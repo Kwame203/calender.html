@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="MyCalenderDisplay" onload="showDate()"></div>
+
+    <script>
+        function showDate() {
+            var date = new Date();
+            var h = date.getFullYear();
+            var m = date.getMonth();
+            var s = date.getDate();
+            var e = date.getDay();
+
+           
+           
+
+            var calender = "Date:" + date + "/" + month + "/" + year + "Day:" + today;
+            setTimeout(showDate, 1000);
+        }
+        showDate();
+    
+    
